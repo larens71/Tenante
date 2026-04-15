@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Record Payment</h2>
+
+<form method="POST">
+
+    Tenant:
+    <select name="tenant_id">
+        {% for t in tenants %}
+        <option value="{{ t[0] }}">{{ t[1] }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    Amount:
+    <input type="number" name="amount"><br><br>
+
+    Date:
+    <input type="date" name="date"><br><br>
+
+    Status:
+    <select name="status">
+        <option value="Paid">Paid</option>
+        <option value="Pending">Pending</option>
+    </select><br><br>
+
+    <button type="submit">Save</button>
+
+</form>
+
+</body>
+</html>

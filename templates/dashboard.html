@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/tenants">Tenants</a>
+    <a href="/properties">Properties</a>
+    <a href="/payments">Payments</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Dashboard</h1>
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="dash-card">
+            <h3>Total Tenants</h3>
+            <p>{{ tenants }}</p>
+        </div>
+
+        <div class="dash-card">
+            <h3>Total Properties</h3>
+            <p>{{ properties }}</p>
+        </div>
+
+        <div class="dash-card">
+            <h3>Total Income</h3>
+            <p>₹{{ income }}</p>
+        </div>
+
+        <div class="dash-card">
+            <h3>Pending Payments</h3>
+            <p>{{ pending }}</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

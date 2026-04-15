@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assign Tenant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+
+<h2>Assign Tenant to Property</h2>
+
+<form method="POST">
+
+    Tenant:
+    <select name="tenant_id">
+        {% for t in tenants %}
+        <option value="{{ t[0] }}">{{ t[1] }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    Property:
+    <select name="property_id">
+        {% for p in properties %}
+        <option value="{{ p[0] }}">{{ p[1] }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <button type="submit">Assign</button>
+
+</form>
+
+</body>
+</html>

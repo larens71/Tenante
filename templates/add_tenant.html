@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Tenant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/tenants">View Tenants</a>
+    <a href="/add_property">Add Property</a>
+    <a href="/dashboard">Dashboard</a>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>Add Tenant</h2>
+
+        <form method="POST">
+            Name:<br>
+            <input type="text" name="name"><br><br>
+
+            Phone:<br>
+            <input type="text" name="phone"><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

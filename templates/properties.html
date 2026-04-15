@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Properties</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Property List</h2>
+
+<table border="1">
+<tr>
+    <th>ID</th>
+    <th>Address</th>
+    <th>Rent</th>
+</tr>
+
+{% for p in properties %}
+<tr>
+    <td>{{ p[0] }}</td>
+    <td>{{ p[1] }}</td>
+    <td>{{ p[2] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

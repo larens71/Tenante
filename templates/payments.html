@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payments</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="navbar">
+    <a href="/">Home</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/tenants">Tenants</a>
+    <a href="/properties">Properties</a>
+    <a href="/assign">Assign</a>
+    <a href="/payment">Payment</a>
+    <a href="/payments">Records</a>
+</div>
+
+
+<div class="container">
+    <div class="card">
+        <h2>Payment Records</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Tenant</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+
+            {% for p in payments %}
+            <tr>
+                <td>{{ p[0] }}</td>
+                <td>{{ p[1] }}</td>
+                <td>{{ p[2] }}</td>
+                <td>{{ p[3] }}</td>
+                <td>{{ p[4] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
